@@ -39,7 +39,7 @@ func (c *HttpClientImplementation) Call(method string, url string, apiKey *strin
 
 	if options != nil {
 		if options.Ctx != nil {
-			req.WithContext(options.Ctx)
+			req = req.WithContext(options.Ctx)
 		}
 
 		if options.IrisIdempotencyKey != nil {
